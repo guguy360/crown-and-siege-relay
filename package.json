@@ -1,0 +1,15 @@
+{
+  "name": "crown-and-siege-relay",
+  "version": "1.0.0",
+  "description": "Lightweight 4G/5G WebSocket 1v1 Relay Server with 6-digit invite codes for Crown & Siege",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
